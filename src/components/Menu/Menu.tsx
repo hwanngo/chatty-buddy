@@ -140,7 +140,7 @@ const Menu = () => {
               <div ref={langRef} className='relative'>
                 <button
                   onClick={() => setLangOpen((v) => !v)}
-                  className='flex items-center gap-1 h-[24px] px-2 rounded-md border text-[11px] font-medium cursor-pointer transition-colors border-[var(--accent)] bg-[rgba(201,100,66,0.08)] text-[var(--accent)] hover:bg-[rgba(201,100,66,0.15)]'
+                  className='flex items-center gap-1 h-[24px] px-2 rounded-md border text-[11px] font-medium cursor-pointer transition-colors border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent-text)] hover:bg-[var(--accent-soft-hover)]'
                 >
                   {languageCodeToShort[i18n.language] ?? i18n.language}
                   <svg
@@ -170,7 +170,7 @@ const Menu = () => {
                         }}
                         className={`w-full text-left px-3 py-1.5 text-[12px] transition-colors ${
                           i18n.language === lang
-                            ? 'text-[var(--accent)] bg-[rgba(201,100,66,0.08)] font-medium'
+                            ? 'text-[var(--accent-text)] bg-[var(--accent-soft)] font-medium'
                             : 'text-[var(--fg-2)] hover:bg-[var(--bg-hover)]'
                         }`}
                       >

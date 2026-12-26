@@ -40,8 +40,8 @@ export default defineConfig(({ mode, command }) => {
           short_name: 'Chatty Buddy',
           description:
             'A clean, lightweight chat interface for OpenAI- and Anthropic-compatible APIs.',
-          theme_color: '#D97757',
-          background_color: '#262624',
+          theme_color: '#2563EB',
+          background_color: '#0b1020',
           display: 'standalone',
           id: '.',
           start_url: '.',

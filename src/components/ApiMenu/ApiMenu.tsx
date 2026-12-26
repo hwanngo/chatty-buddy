@@ -201,7 +201,7 @@ const ApiMenu = ({
           />
           <button
             type='button'
-            className='mt-2 text-sm text-[var(--accent)]'
+            className='mt-2 text-sm text-[var(--accent-text)]'
             aria-pressed={showKey}
             onClick={() => setShowKey(!showKey)}
           >

@@ -26,7 +26,7 @@ const EmptyState = ({
 
   return (
     <div className='flex flex-col items-center text-center px-2 pt-10 pb-6 gap-3'>
-      <h2 className='font-serif text-2xl text-[var(--fg)]'>
+      <h2 className='text-2xl text-[var(--fg)]'>
         {t('emptyState.greeting')}
       </h2>
       <p className='text-sm text-[var(--fg-3)]'>{t('emptyState.subtitle')}</p>

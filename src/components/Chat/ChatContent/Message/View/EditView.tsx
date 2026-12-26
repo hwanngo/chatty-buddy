@@ -963,7 +963,7 @@ const InputToolbar = ({
                   <span
                     className={`px-2 py-0.5 rounded-md text-[11px] font-medium border ${
                       reasoningEffort
-                        ? 'border-[var(--accent)] text-[var(--accent)]'
+                        ? 'border-[var(--accent)] text-[var(--accent-text)]'
                         : 'border-[var(--border-mid)] text-[var(--fg-3)]'
                     }`}
                   >
@@ -1001,7 +1001,7 @@ const InputToolbar = ({
                   <span
                     className={`px-2 py-0.5 rounded-md text-[11px] font-medium border ${
                       imageDetail !== 'auto'
-                        ? 'border-[var(--accent)] text-[var(--accent)]'
+                        ? 'border-[var(--accent)] text-[var(--accent-text)]'
                         : 'border-[var(--border-mid)] text-[var(--fg-3)]'
                     }`}
                   >
@@ -1068,7 +1068,7 @@ const InputToolbar = ({
                 }
                 setIsDropdownOpen((v) => !v);
               }}
-              className='flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-[var(--accent)] bg-[var(--accent)]/10 text-[var(--accent)] text-[12px] font-medium whitespace-nowrap hover:bg-[var(--accent)]/[0.16] transition-colors cursor-pointer'
+              className='flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-[var(--accent)] bg-[var(--accent)]/10 text-[var(--accent-text)] text-[12px] font-medium whitespace-nowrap hover:bg-[var(--accent)]/[0.16] transition-colors cursor-pointer'
             >
               {customModels.find((m) => m.id === chat.config.model)
                 ? `${customModels.find((m) => m.id === chat.config.model)?.name} ${t('customModels.customLabel')}`

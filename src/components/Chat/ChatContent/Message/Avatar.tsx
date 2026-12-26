@@ -5,7 +5,7 @@ const Avatar = React.memo(({ role }: { role: Role }) => {
   const configs: Record<string, { symbol: string; className: string }> = {
     user: {
       symbol: 'U',
-      className: 'bg-[var(--accent)]/10 text-[var(--accent)]',
+      className: 'bg-[var(--accent)]/10 text-[var(--accent-text)]',
     },
     assistant: {
       symbol: '✦',

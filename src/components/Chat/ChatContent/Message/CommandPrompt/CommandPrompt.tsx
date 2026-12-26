@@ -67,7 +67,7 @@ const CommandPrompt = ({
             className='bg-[var(--bg-card)] rounded-lg shadow-[var(--shadow-float)] border border-[var(--border-mid)] text-[var(--fg)]'
           >
             <div className='px-4 pt-3 pb-2 border-b border-[var(--border-mid)]'>
-              <h3 className='text-[13px] font-medium font-serif text-[var(--fg)]'>
+              <h3 className='text-[13px] font-medium text-[var(--fg)]'>
                 {t('promptLibrary')}
               </h3>
             </div>

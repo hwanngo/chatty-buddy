@@ -55,7 +55,7 @@ const ErrorFallback = ({ onReset }: { onReset?: () => void }) => {
         </p>
         <h1
           id='recovery-title'
-          className='font-serif text-3xl font-medium text-[var(--fg)] leading-tight'
+          className='text-3xl font-medium text-[var(--fg)] leading-tight'
         >
           {t('error.title', {
             defaultValue: 'Let’s get you back to your chats',

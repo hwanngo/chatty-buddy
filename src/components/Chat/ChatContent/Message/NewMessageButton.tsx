@@ -54,7 +54,7 @@ const NewMessageButton = React.memo(
         aria-label='insert message'
       >
         <button
-          className='flex items-center justify-center w-6 h-6 rounded-full border border-[var(--border-mid)] bg-transparent text-[var(--fg-3)] opacity-30 hover:opacity-100 hover:text-[var(--accent)] hover:border-[var(--accent)] transition-all duration-150 cursor-pointer'
+          className='flex items-center justify-center w-6 h-6 rounded-full border border-[var(--border-mid)] bg-transparent text-[var(--fg-3)] opacity-30 hover:opacity-100 hover:text-[var(--accent-text)] hover:border-[var(--accent)] transition-all duration-150 cursor-pointer'
           onClick={addMessage}
           title={t('insertMessage')}
         >

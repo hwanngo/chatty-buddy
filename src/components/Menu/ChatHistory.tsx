@@ -179,7 +179,7 @@ const ChatHistory = React.memo(
         onDragStart={handleDragStart}
       >
         <span
-          className={active ? 'text-[var(--accent)]' : 'text-[var(--fg-2)]'}
+          className={active ? 'text-[var(--accent-text)]' : 'text-[var(--fg-2)]'}
         >
           <Icon name='chat' />
         </span>

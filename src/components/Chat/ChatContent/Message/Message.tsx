@@ -25,7 +25,7 @@ import { ModelOptions } from '@utils/modelReader';
 
 const roleBg: Record<string, string> = {
   system: 'bg-[var(--bg-card)]',
-  user: 'bg-[rgba(201,100,66,0.07)] dark:bg-[rgba(201,100,66,0.10)]',
+  user: 'bg-[var(--accent-soft)]',
   assistant: 'bg-[var(--bg)]',
 };
 

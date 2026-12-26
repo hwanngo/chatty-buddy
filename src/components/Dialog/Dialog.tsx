@@ -134,7 +134,7 @@ const Dialog = ({
           <div className='flex items-center justify-between p-4 border-b border-[var(--border)] rounded-t flex-shrink-0'>
             <h3
               id={titleId}
-              className='ml-2 text-lg font-medium font-serif text-[var(--fg)]'
+              className='ml-2 text-lg font-medium text-[var(--fg)]'
             >
               {title ?? t('common.information')}
             </h3>

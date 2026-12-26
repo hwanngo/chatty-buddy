@@ -175,7 +175,7 @@ const CustomModelsManager = () => {
                 <button
                   type='button'
                   onClick={() => setShowAdvanced(!showAdvanced)}
-                  className='text-left text-sm font-medium text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors focus:outline-none'
+                  className='text-left text-sm font-medium text-[var(--accent-text)] hover:text-[var(--accent-hover)] transition-colors focus:outline-none'
                 >
                   {showAdvanced
                     ? t('customModels.hideAdvanced') || ''
