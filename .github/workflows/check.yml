@@ -1,8 +1,11 @@
 name: Validate changes
 on:
+  # A change that only touches docs has nothing to build or test.
   pull_request:
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE*']
   push:
     branches: [main]
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE*']
 permissions:
   contents: read
 concurrency:
