@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" alt="Chatty Buddy logo" width="96" height="96">
+
 # Chatty Buddy
 
 A browser-based chat workspace for OpenAI-compatible, Anthropic Messages, and Ollama APIs. React 19, TypeScript 6, Zustand 5, Tailwind 4 and Vite 8 build a static site and installable PWA. There is no application server or application account system.
